@@ -1,1251 +1,600 @@
 {
  "strategie": "Momentum S&P 500 (V5) — 50 titres, rééquilibrage mensuel",
- "date_cours": "2026-11-06",
- "derniere_execution": "2026-11-07 07:02 UTC",
+ "date_cours": "2026-11-13",
+ "derniere_execution": "2026-11-14 07:06 UTC",
  "debut_simulation": "2026-10-08",
  "capital_initial": 10000.0,
- "valeur_strategie": 9258.58,
- "valeur_spy": 9500.73,
+ "valeur_strategie": 9566.02,
+ "valeur_spy": 9747.26,
  "liquidites": 2.23,
  "performances": {
   "semaine": {
-   "strategie": -0.04256,
-   "spy": -0.02703,
-   "ecart": -0.01553
+   "strategie": 0.03321,
+   "spy": 0.02595,
+   "ecart": 0.00726
   },
   "mois_en_cours": {
-   "strategie": -0.04256,
-   "spy": -0.02703,
-   "ecart": -0.01553
+   "strategie": -0.01077,
+   "spy": -0.00179,
+   "ecart": -0.00898
   },
   "annee_en_cours": {
-   "strategie": -0.07322,
-   "spy": -0.04993,
-   "ecart": -0.02329
+   "strategie": -0.04244,
+   "spy": -0.02527,
+   "ecart": -0.01717
   },
   "depuis_debut": {
-   "strategie": -0.07322,
-   "spy": -0.04993,
-   "ecart": -0.02329
+   "strategie": -0.04244,
+   "spy": -0.02527,
+   "ecart": -0.01717
   }
  },
  "pire_baisse_depuis_debut": {
   "strategie": -0.0826,
   "spy": -0.05559
  },
- "nb_semaines_suivies": 6,
- "semaines_battant_spy": 2,
+ "nb_semaines_suivies": 7,
+ "semaines_battant_spy": 3,
  "dernier_reequilibrage": "2026-10",
- "reequilibrage_cette_semaine": true,
- "operations_cette_semaine": [
-  {
-   "date": "2026-11-06",
-   "ticker": "A",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 1.059321,
-   "prix": 174.76,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "ABNB",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.22404,
-   "prix": 189.99,
-   "montant": -232.56,
-   "frais": 0.23
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "ADP",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.12773,
-   "prix": 303.35,
-   "montant": -38.75,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "AES",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.93276,
-   "prix": 14.87,
-   "montant": -13.87,
-   "frais": 0.01
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "AIZ",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.129224,
-   "prix": 307.0,
-   "montant": -39.67,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "AMD",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.090368,
-   "prix": 449.04,
-   "montant": 40.58,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "BAC",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -3.726917,
-   "prix": 49.42,
-   "montant": -184.18,
-   "frais": 0.18
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "BAX",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -1.181589,
-   "prix": 25.79,
-   "montant": -30.47,
-   "frais": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "BBY",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 1.858144,
-   "prix": 99.63,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "BEN",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -6.166666,
-   "prix": 33.73,
-   "montant": -208.0,
-   "frais": 0.21
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "BNY",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.391268,
-   "prix": 147.72,
-   "montant": -205.52,
-   "frais": 0.21
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "BXP",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -3.368173,
-   "prix": 65.01,
-   "montant": -218.96,
-   "frais": 0.22
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "CNC",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.441225,
-   "prix": 69.74,
-   "montant": -30.77,
-   "frais": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "CPAY",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.090187,
-   "prix": 455.16,
-   "montant": -41.05,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "CRL",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.121978,
-   "prix": 337.52,
-   "montant": -41.17,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "CRWD",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.093846,
-   "prix": 216.9,
-   "montant": 20.36,
-   "frais": 0.02
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "DAL",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 2.123015,
-   "prix": 87.2,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "DASH",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.042199,
-   "prix": 179.67,
-   "montant": -187.25,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "DDOG",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.304268,
-   "prix": 179.04,
-   "montant": 54.48,
-   "frais": 0.05
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "DELL",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.21575,
-   "prix": 328.53,
-   "montant": 70.88,
-   "frais": 0.07
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "DOC",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 9.137557,
-   "prix": 20.26,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "DXCM",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 2.331279,
-   "prix": 79.41,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "EXPD",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.028639,
-   "prix": 184.61,
-   "montant": -5.29,
-   "frais": 0.01
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "FTNT",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.501199,
-   "prix": 118.84,
-   "montant": 59.56,
-   "frais": 0.06
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "GEN",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -8.782418,
-   "prix": 29.79,
-   "montant": -261.63,
-   "frais": 0.26
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "GL",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.203035,
-   "prix": 157.18,
-   "montant": -189.09,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "HOOD",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 2.28806,
-   "prix": 80.91,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "HPE",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 1.320982,
-   "prix": 44.77,
-   "montant": 59.14,
-   "frais": 0.06
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "HPQ",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 6.504811,
-   "prix": 28.46,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "HUM",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.089304,
-   "prix": 433.74,
-   "montant": -38.73,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "IBKR",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -2.310628,
-   "prix": 75.82,
-   "montant": -175.19,
-   "frais": 0.18
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "INTC",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.865895,
-   "prix": 56.28,
-   "montant": -105.01,
-   "frais": 0.11
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "IQV",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.090747,
-   "prix": 271.83,
-   "montant": -24.67,
-   "frais": 0.02
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "MET",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.145184,
-   "prix": 98.27,
-   "montant": -14.27,
-   "frais": 0.01
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "MPC",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.065448,
-   "prix": 372.74,
-   "montant": 24.4,
-   "frais": 0.02
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "MRK",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 1.261684,
-   "prix": 146.73,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "MRNA",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 0.728301,
-   "prix": 254.19,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "MRVL",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.583652,
-   "prix": 141.2,
-   "montant": 82.41,
-   "frais": 0.08
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "MS",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.065941,
-   "prix": 181.44,
-   "montant": -193.4,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "MU",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.075413,
-   "prix": 690.0,
-   "montant": 52.03,
-   "frais": 0.05
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "NTAP",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.229447,
-   "prix": 169.19,
-   "montant": 38.82,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "NTRS",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.185757,
-   "prix": 172.76,
-   "montant": -204.85,
-   "frais": 0.2
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "NUE",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -0.811733,
-   "prix": 244.97,
-   "montant": -198.85,
-   "frais": 0.2
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "PANW",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.088497,
-   "prix": 313.84,
-   "montant": 27.77,
-   "frais": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "PAYX",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -1.912694,
-   "prix": 117.06,
-   "montant": -223.9,
-   "frais": 0.22
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "PRU",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 1.552557,
-   "prix": 119.24,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "PSX",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.043889,
-   "prix": 245.72,
-   "montant": 10.78,
-   "frais": 0.01
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "RVTY",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.119571,
-   "prix": 155.11,
-   "montant": -18.55,
-   "frais": 0.02
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "SJM",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.255173,
-   "prix": 130.55,
-   "montant": -33.31,
-   "frais": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "SNDK",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.097552,
-   "prix": 835.06,
-   "montant": 81.46,
-   "frais": 0.08
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "SOLV",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.263915,
-   "prix": 90.38,
-   "montant": -23.85,
-   "frais": 0.02
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "STT",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.022941,
-   "prix": 165.56,
-   "montant": -3.8,
-   "frais": 0.0
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "STX",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.143721,
-   "prix": 460.99,
-   "montant": 66.25,
-   "frais": 0.07
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "TGT",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.122375,
-   "prix": 158.41,
-   "montant": -19.39,
-   "frais": 0.02
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "TMO",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 0.266462,
-   "prix": 694.76,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "TRV",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 0.468439,
-   "prix": 395.2,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "UNH",
-   "operation": "VENTE",
-   "type": "sortie",
-   "actions": -0.538617,
-   "prix": 394.15,
-   "montant": -212.3,
-   "frais": 0.21
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "V",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.094643,
-   "prix": 422.65,
-   "montant": -40.0,
-   "frais": 0.04
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "VEEV",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.091935,
-   "prix": 303.73,
-   "montant": -27.92,
-   "frais": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "VLO",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.084151,
-   "prix": 346.45,
-   "montant": 29.15,
-   "frais": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "WAT",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 0.404561,
-   "prix": 457.6,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "WDAY",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 0.959704,
-   "prix": 192.9,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "WSM",
-   "operation": "ACHAT",
-   "type": "nouvelle",
-   "actions": 0.728674,
-   "prix": 254.06,
-   "montant": 185.13,
-   "frais": 0.19
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "WST",
-   "operation": "VENTE",
-   "type": "ajustement",
-   "actions": -0.086967,
-   "prix": 399.81,
-   "montant": -34.77,
-   "frais": 0.03
-  },
-  {
-   "date": "2026-11-06",
-   "ticker": "ZBRA",
-   "operation": "ACHAT",
-   "type": "ajustement",
-   "actions": 0.052048,
-   "prix": 322.02,
-   "montant": 16.76,
-   "frais": 0.02
-  }
- ],
+ "reequilibrage_cette_semaine": false,
+ "operations_cette_semaine": [],
  "frais_totaux": 17.08,
  "nb_transactions_totales": 115,
  "positions": [
   {
-   "ticker": "ADP",
-   "secteur": "Industrie",
-   "valeur": 185.13,
-   "prix": 303.3500061035156,
-   "prix_achat": 270.7300109863281,
-   "perf_depuis_achat": 0.1205,
+   "ticker": "AMD",
+   "secteur": "IT",
+   "valeur": 220.18,
+   "prix": 534.0599975585938,
+   "prix_achat": 620.6799926757812,
+   "perf_depuis_achat": -0.1396,
    "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.023
   },
   {
-   "ticker": "AES",
-   "secteur": "Services publics",
-   "valeur": 185.13,
-   "prix": 14.869999885559082,
-   "prix_achat": 14.930000305175781,
-   "perf_depuis_achat": -0.004,
+   "ticker": "STX",
+   "secteur": "IT",
+   "valeur": 212.15,
+   "prix": 528.2899780273438,
+   "prix_achat": 774.8250122070312,
+   "perf_depuis_achat": -0.3182,
    "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0222
+  },
+  {
+   "ticker": "MU",
+   "secteur": "IT",
+   "valeur": 208.82,
+   "prix": 778.3099975585938,
+   "prix_achat": 1035.8399658203125,
+   "perf_depuis_achat": -0.2486,
+   "date_achat": "2026-10-08",
+   "poids": 0.0218
+  },
+  {
+   "ticker": "MPC",
+   "secteur": "Énergie",
+   "valeur": 205.94,
+   "prix": 414.6499938964844,
+   "prix_achat": 463.3399963378906,
+   "perf_depuis_achat": -0.1051,
+   "date_achat": "2026-10-08",
+   "poids": 0.0215
+  },
+  {
+   "ticker": "MRVL",
+   "secteur": "IT",
+   "valeur": 205.53,
+   "prix": 156.75999450683594,
+   "prix_achat": 274.6600036621094,
+   "perf_depuis_achat": -0.4293,
+   "date_achat": "2026-10-08",
+   "poids": 0.0215
+  },
+  {
+   "ticker": "VLO",
+   "secteur": "Énergie",
+   "valeur": 202.96,
+   "prix": 379.8299865722656,
+   "prix_achat": 443.79998779296875,
+   "perf_depuis_achat": -0.1441,
+   "date_achat": "2026-10-08",
+   "poids": 0.0212
+  },
+  {
+   "ticker": "HPE",
+   "secteur": "IT",
+   "valeur": 199.68,
+   "prix": 48.290000915527344,
+   "prix_achat": 71.0,
+   "perf_depuis_achat": -0.3199,
+   "date_achat": "2026-10-08",
+   "poids": 0.0209
+  },
+  {
+   "ticker": "PSX",
+   "secteur": "Énergie",
+   "valeur": 199.58,
+   "prix": 264.8999938964844,
+   "prix_achat": 281.6000061035156,
+   "perf_depuis_achat": -0.0593,
+   "date_achat": "2026-10-08",
+   "poids": 0.0209
+  },
+  {
+   "ticker": "NTAP",
+   "secteur": "IT",
+   "valeur": 198.45,
+   "prix": 181.3699951171875,
+   "prix_achat": 231.0500030517578,
+   "perf_depuis_achat": -0.215,
+   "date_achat": "2026-10-08",
+   "poids": 0.0207
+  },
+  {
+   "ticker": "FTNT",
+   "secteur": "IT",
+   "valeur": 198.18,
+   "prix": 127.22000122070312,
+   "prix_achat": 189.10000610351562,
+   "perf_depuis_achat": -0.3272,
+   "date_achat": "2026-10-08",
+   "poids": 0.0207
+  },
+  {
+   "ticker": "SNDK",
+   "secteur": "IT",
+   "valeur": 196.2,
+   "prix": 885.010009765625,
+   "prix_achat": 1609.4599609375,
+   "perf_depuis_achat": -0.4501,
+   "date_achat": "2026-10-08",
+   "poids": 0.0205
+  },
+  {
+   "ticker": "EXPD",
+   "secteur": "Industrie",
+   "valeur": 195.35,
+   "prix": 194.8000030517578,
+   "prix_achat": 193.7100067138672,
+   "perf_depuis_achat": 0.0056,
+   "date_achat": "2026-10-08",
+   "poids": 0.0204
+  },
+  {
+   "ticker": "DXCM",
+   "secteur": "Santé",
+   "valeur": 194.27,
+   "prix": 83.33000183105469,
+   "prix_achat": 79.41000366210938,
+   "perf_depuis_achat": 0.0494,
+   "date_achat": "2026-11-06",
+   "poids": 0.0203
   },
   {
    "ticker": "AIZ",
    "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 307.0,
+   "valeur": 194.24,
+   "prix": 322.1099853515625,
    "prix_achat": 272.8599853515625,
-   "perf_depuis_achat": 0.1251,
+   "perf_depuis_achat": 0.1805,
    "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0203
   },
   {
-   "ticker": "AMD",
+   "ticker": "DELL",
    "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 449.0400085449219,
-   "prix_achat": 620.6799926757812,
-   "perf_depuis_achat": -0.2765,
+   "valeur": 194.14,
+   "prix": 344.5299987792969,
+   "prix_achat": 574.5499877929688,
+   "perf_depuis_achat": -0.4003,
    "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0203
   },
   {
-   "ticker": "BAX",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 25.790000915527344,
-   "prix_achat": 23.899999618530273,
-   "perf_depuis_achat": 0.0791,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "CNC",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 69.73999786376953,
-   "prix_achat": 64.54000091552734,
-   "perf_depuis_achat": 0.0806,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "CPAY",
+   "ticker": "STT",
    "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 455.1600036621094,
-   "prix_achat": 402.0799865722656,
-   "perf_depuis_achat": 0.132,
+   "valeur": 193.95,
+   "prix": 173.4499969482422,
+   "prix_achat": 175.08999633789062,
+   "perf_depuis_achat": -0.0094,
    "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "CRL",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 337.5199890136719,
-   "prix_achat": 298.0,
-   "perf_depuis_achat": 0.1326,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0203
   },
   {
    "ticker": "CRWD",
    "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 216.89999389648438,
+   "valeur": 193.41,
+   "prix": 226.61000061035156,
    "prix_achat": 263.010009765625,
-   "perf_depuis_achat": -0.1753,
+   "perf_depuis_achat": -0.1384,
    "date_achat": "2026-10-08",
+   "poids": 0.0202
+  },
+  {
+   "ticker": "MET",
+   "secteur": "Finance",
+   "valeur": 193.38,
+   "prix": 102.6500015258789,
+   "prix_achat": 98.47000122070312,
+   "perf_depuis_achat": 0.0424,
+   "date_achat": "2026-10-08",
+   "poids": 0.0202
+  },
+  {
+   "ticker": "BBY",
+   "secteur": "Conso. cyclique",
+   "valeur": 193.38,
+   "prix": 104.06999969482422,
+   "prix_achat": 99.62999725341797,
+   "perf_depuis_achat": 0.0446,
+   "date_achat": "2026-11-06",
+   "poids": 0.0202
+  },
+  {
+   "ticker": "WST",
+   "secteur": "Santé",
+   "valeur": 192.82,
+   "prix": 416.4200134277344,
+   "prix_achat": 363.2699890136719,
+   "perf_depuis_achat": 0.1463,
+   "date_achat": "2026-10-08",
+   "poids": 0.0202
+  },
+  {
+   "ticker": "HUM",
+   "secteur": "Santé",
+   "valeur": 192.07,
+   "prix": 450.0,
+   "prix_achat": 387.1199951171875,
+   "perf_depuis_achat": 0.1624,
+   "date_achat": "2026-10-08",
+   "poids": 0.0201
+  },
+  {
+   "ticker": "PRU",
+   "secteur": "Finance",
+   "valeur": 191.82,
+   "prix": 123.55000305175781,
+   "prix_achat": 119.23999786376953,
+   "perf_depuis_achat": 0.0361,
+   "date_achat": "2026-11-06",
+   "poids": 0.0201
+  },
+  {
+   "ticker": "HPQ",
+   "secteur": "IT",
+   "valeur": 190.98,
+   "prix": 29.360000610351562,
+   "prix_achat": 28.459999084472656,
+   "perf_depuis_achat": 0.0316,
+   "date_achat": "2026-11-06",
    "poids": 0.02
   },
   {
    "ticker": "DDOG",
    "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 179.0399932861328,
+   "valeur": 190.42,
+   "prix": 184.16000366210938,
    "prix_achat": 273.79998779296875,
-   "perf_depuis_achat": -0.3461,
+   "perf_depuis_achat": -0.3274,
    "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "DELL",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 328.5299987792969,
-   "prix_achat": 574.5499877929688,
-   "perf_depuis_achat": -0.4282,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "EXPD",
-   "secteur": "Industrie",
-   "valeur": 185.13,
-   "prix": 184.61000061035156,
-   "prix_achat": 193.7100067138672,
-   "perf_depuis_achat": -0.047,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "FTNT",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 118.83999633789062,
-   "prix_achat": 189.10000610351562,
-   "perf_depuis_achat": -0.3715,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "HPE",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 44.77000045776367,
-   "prix_achat": 71.0,
-   "perf_depuis_achat": -0.3694,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "HUM",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 433.739990234375,
-   "prix_achat": 387.1199951171875,
-   "perf_depuis_achat": 0.1204,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "IQV",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 271.8299865722656,
-   "prix_achat": 258.8800048828125,
-   "perf_depuis_achat": 0.05,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "MET",
-   "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 98.2699966430664,
-   "prix_achat": 98.47000122070312,
-   "perf_depuis_achat": -0.002,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "MPC",
-   "secteur": "Énergie",
-   "valeur": 185.13,
-   "prix": 372.739990234375,
-   "prix_achat": 463.3399963378906,
-   "perf_depuis_achat": -0.1955,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "MRVL",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 141.1999969482422,
-   "prix_achat": 274.6600036621094,
-   "perf_depuis_achat": -0.4859,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "MU",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 690.0,
-   "prix_achat": 1035.8399658203125,
-   "perf_depuis_achat": -0.3339,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "NTAP",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 169.19000244140625,
-   "prix_achat": 231.0500030517578,
-   "perf_depuis_achat": -0.2677,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0199
   },
   {
    "ticker": "PANW",
    "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 313.8399963378906,
+   "valeur": 190.08,
+   "prix": 322.239990234375,
    "prix_achat": 398.5,
-   "perf_depuis_achat": -0.2124,
+   "perf_depuis_achat": -0.1914,
    "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0199
   },
   {
-   "ticker": "PSX",
-   "secteur": "Énergie",
-   "valeur": 185.13,
-   "prix": 245.72000122070312,
-   "prix_achat": 281.6000061035156,
-   "perf_depuis_achat": -0.1274,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "RVTY",
+   "ticker": "CNC",
    "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 155.11000061035156,
-   "prix_achat": 152.16000366210938,
-   "perf_depuis_achat": 0.0194,
+   "valeur": 189.19,
+   "prix": 71.2699966430664,
+   "prix_achat": 64.54000091552734,
+   "perf_depuis_achat": 0.1043,
    "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0198
   },
   {
-   "ticker": "SJM",
-   "secteur": "Conso. de base",
-   "valeur": 185.13,
-   "prix": 130.5500030517578,
-   "prix_achat": 119.41000366210938,
-   "perf_depuis_achat": 0.0933,
+   "ticker": "ADP",
+   "secteur": "Industrie",
+   "valeur": 189.14,
+   "prix": 309.92999267578125,
+   "prix_achat": 270.7300109863281,
+   "perf_depuis_achat": 0.1448,
    "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "SNDK",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 835.0599975585938,
-   "prix_achat": 1609.4599609375,
-   "perf_depuis_achat": -0.4812,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "STT",
-   "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 165.55999755859375,
-   "prix_achat": 175.08999633789062,
-   "perf_depuis_achat": -0.0544,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "STX",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 460.989990234375,
-   "prix_achat": 774.8250122070312,
-   "perf_depuis_achat": -0.405,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "TGT",
-   "secteur": "Conso. de base",
-   "valeur": 185.13,
-   "prix": 158.41000366210938,
-   "prix_achat": 154.75999450683594,
-   "perf_depuis_achat": 0.0236,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "V",
-   "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 422.6499938964844,
-   "prix_achat": 375.1000061035156,
-   "perf_depuis_achat": 0.1268,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "VEEV",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 303.7300109863281,
-   "prix_achat": 284.8399963378906,
-   "perf_depuis_achat": 0.0663,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "VLO",
-   "secteur": "Énergie",
-   "valeur": 185.13,
-   "prix": 346.45001220703125,
-   "prix_achat": 443.79998779296875,
-   "perf_depuis_achat": -0.2194,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "WST",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 399.80999755859375,
-   "prix_achat": 363.2699890136719,
-   "perf_depuis_achat": 0.1006,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "ZBRA",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 322.0199890136719,
-   "prix_achat": 382.1400146484375,
-   "perf_depuis_achat": -0.1573,
-   "date_achat": "2026-10-08",
-   "poids": 0.02
-  },
-  {
-   "ticker": "A",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 174.75999450683594,
-   "prix_achat": 174.75999450683594,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "BBY",
-   "secteur": "Conso. cyclique",
-   "valeur": 185.13,
-   "prix": 99.62999725341797,
-   "prix_achat": 99.62999725341797,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "DOC",
-   "secteur": "Immobilier",
-   "valeur": 185.13,
-   "prix": 20.260000228881836,
-   "prix_achat": 20.260000228881836,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "DXCM",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 79.41000366210938,
-   "prix_achat": 79.41000366210938,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "HOOD",
-   "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 80.91000366210938,
-   "prix_achat": 80.91000366210938,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "HPQ",
-   "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 28.459999084472656,
-   "prix_achat": 28.459999084472656,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "MRK",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 146.72999572753906,
-   "prix_achat": 146.72999572753906,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "MRNA",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 254.19000244140625,
-   "prix_achat": 254.19000244140625,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "PRU",
-   "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 119.23999786376953,
-   "prix_achat": 119.23999786376953,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
+   "poids": 0.0198
   },
   {
    "ticker": "TRV",
    "secteur": "Finance",
-   "valeur": 185.13,
-   "prix": 395.20001220703125,
+   "valeur": 188.89,
+   "prix": 403.2300109863281,
    "prix_achat": 395.20001220703125,
-   "perf_depuis_achat": 0.0,
+   "perf_depuis_achat": 0.0203,
    "date_achat": "2026-11-06",
-   "poids": 0.02
+   "poids": 0.0197
   },
   {
-   "ticker": "WAT",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 457.6000061035156,
-   "prix_achat": 457.6000061035156,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
+   "ticker": "TGT",
+   "secteur": "Conso. de base",
+   "valeur": 188.68,
+   "prix": 161.4499969482422,
+   "prix_achat": 154.75999450683594,
+   "perf_depuis_achat": 0.0432,
+   "date_achat": "2026-10-08",
+   "poids": 0.0197
   },
   {
    "ticker": "WDAY",
    "secteur": "IT",
-   "valeur": 185.13,
-   "prix": 192.89999389648438,
+   "valeur": 188.53,
+   "prix": 196.4499969482422,
    "prix_achat": 192.89999389648438,
-   "perf_depuis_achat": 0.0,
+   "perf_depuis_achat": 0.0184,
    "date_achat": "2026-11-06",
-   "poids": 0.02
+   "poids": 0.0197
   },
   {
-   "ticker": "WSM",
-   "secteur": "Conso. cyclique",
-   "valeur": 185.13,
-   "prix": 254.05999755859375,
-   "prix_achat": 254.05999755859375,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
-  },
-  {
-   "ticker": "SOLV",
-   "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 90.37999725341797,
-   "prix_achat": 86.41000366210938,
-   "perf_depuis_achat": 0.0459,
+   "ticker": "SJM",
+   "secteur": "Conso. de base",
+   "valeur": 188.16,
+   "prix": 132.69000244140625,
+   "prix_achat": 119.41000366210938,
+   "perf_depuis_achat": 0.1112,
    "date_achat": "2026-10-08",
-   "poids": 0.02
+   "poids": 0.0197
   },
   {
-   "ticker": "DAL",
-   "secteur": "Industrie",
-   "valeur": 185.13,
-   "prix": 87.19999694824219,
-   "prix_achat": 87.19999694824219,
-   "perf_depuis_achat": 0.0,
-   "date_achat": "2026-11-06",
-   "poids": 0.02
+   "ticker": "CPAY",
+   "secteur": "Finance",
+   "valeur": 188.0,
+   "prix": 462.2200012207031,
+   "prix_achat": 402.0799865722656,
+   "perf_depuis_achat": 0.1496,
+   "date_achat": "2026-10-08",
+   "poids": 0.0197
   },
   {
    "ticker": "TMO",
    "secteur": "Santé",
-   "valeur": 185.13,
-   "prix": 694.760009765625,
+   "valeur": 186.58,
+   "prix": 700.219970703125,
    "prix_achat": 694.760009765625,
-   "perf_depuis_achat": 0.0,
+   "perf_depuis_achat": 0.0079,
    "date_achat": "2026-11-06",
-   "poids": 0.02
-  }
- ],
- "repartition_secteurs": {
-  "IT": 0.3,
-  "Santé": 0.3,
-  "Finance": 0.16,
-  "Industrie": 0.06,
-  "Énergie": 0.06,
-  "Conso. de base": 0.04,
-  "Conso. cyclique": 0.04,
-  "Services publics": 0.02,
-  "Immobilier": 0.02
- },
- "meilleures_lignes": [
-  {
-   "ticker": "CRL",
-   "perf": 0.1326
-  },
-  {
-   "ticker": "CPAY",
-   "perf": 0.132
+   "poids": 0.0195
   },
   {
    "ticker": "V",
-   "perf": 0.1268
+   "secteur": "Finance",
+   "valeur": 186.49,
+   "prix": 425.760009765625,
+   "prix_achat": 375.1000061035156,
+   "perf_depuis_achat": 0.1351,
+   "date_achat": "2026-10-08",
+   "poids": 0.0195
   },
   {
+   "ticker": "MRK",
+   "secteur": "Santé",
+   "valeur": 186.43,
+   "prix": 147.75999450683594,
+   "prix_achat": 146.72999572753906,
+   "perf_depuis_achat": 0.007,
+   "date_achat": "2026-11-06",
+   "poids": 0.0195
+  },
+  {
+   "ticker": "ZBRA",
+   "secteur": "IT",
+   "valeur": 186.27,
+   "prix": 324.0,
+   "prix_achat": 382.1400146484375,
+   "perf_depuis_achat": -0.1521,
+   "date_achat": "2026-10-08",
+   "poids": 0.0195
+  },
+  {
+   "ticker": "WAT",
+   "secteur": "Santé",
+   "valeur": 186.2,
+   "prix": 460.25,
+   "prix_achat": 457.6000061035156,
+   "perf_depuis_achat": 0.0058,
+   "date_achat": "2026-11-06",
+   "poids": 0.0195
+  },
+  {
+   "ticker": "AES",
+   "secteur": "Services publics",
+   "valeur": 185.62,
+   "prix": 14.90999984741211,
+   "prix_achat": 14.930000305175781,
+   "perf_depuis_achat": -0.0013,
+   "date_achat": "2026-10-08",
+   "poids": 0.0194
+  },
+  {
+   "ticker": "CRL",
+   "secteur": "Santé",
+   "valeur": 185.37,
+   "prix": 337.9700012207031,
+   "prix_achat": 298.0,
+   "perf_depuis_achat": 0.1341,
+   "date_achat": "2026-10-08",
+   "poids": 0.0194
+  },
+  {
+   "ticker": "BAX",
+   "secteur": "Santé",
+   "valeur": 185.27,
+   "prix": 25.809999465942383,
+   "prix_achat": 23.899999618530273,
+   "perf_depuis_achat": 0.0799,
+   "date_achat": "2026-10-08",
+   "poids": 0.0194
+  },
+  {
+   "ticker": "WSM",
+   "secteur": "Conso. cyclique",
+   "valeur": 185.12,
+   "prix": 254.0500030517578,
+   "prix_achat": 254.05999755859375,
+   "perf_depuis_achat": -0.0,
+   "date_achat": "2026-11-06",
+   "poids": 0.0194
+  },
+  {
+   "ticker": "A",
+   "secteur": "Santé",
+   "valeur": 184.28,
+   "prix": 173.9600067138672,
+   "prix_achat": 174.75999450683594,
+   "perf_depuis_achat": -0.0046,
+   "date_achat": "2026-11-06",
+   "poids": 0.0193
+  },
+  {
+   "ticker": "RVTY",
+   "secteur": "Santé",
+   "valeur": 184.27,
+   "prix": 154.38999938964844,
+   "prix_achat": 152.16000366210938,
+   "perf_depuis_achat": 0.0147,
+   "date_achat": "2026-10-08",
+   "poids": 0.0193
+  },
+  {
+   "ticker": "VEEV",
+   "secteur": "Santé",
+   "valeur": 183.79,
+   "prix": 301.5299987792969,
+   "prix_achat": 284.8399963378906,
+   "perf_depuis_achat": 0.0586,
+   "date_achat": "2026-10-08",
+   "poids": 0.0192
+  },
+  {
+   "ticker": "DAL",
+   "secteur": "Industrie",
+   "valeur": 183.11,
+   "prix": 86.25,
+   "prix_achat": 87.19999694824219,
+   "perf_depuis_achat": -0.0109,
+   "date_achat": "2026-11-06",
+   "poids": 0.0191
+  },
+  {
+   "ticker": "DOC",
+   "secteur": "Immobilier",
+   "valeur": 182.57,
+   "prix": 19.979999542236328,
+   "prix_achat": 20.260000228881836,
+   "perf_depuis_achat": -0.0138,
+   "date_achat": "2026-11-06",
+   "poids": 0.0191
+  },
+  {
+   "ticker": "SOLV",
+   "secteur": "Santé",
+   "valeur": 182.46,
+   "prix": 89.08000183105469,
+   "prix_achat": 86.41000366210938,
+   "perf_depuis_achat": 0.0309,
+   "date_achat": "2026-10-08",
+   "poids": 0.0191
+  },
+  {
+   "ticker": "IQV",
+   "secteur": "Santé",
+   "valeur": 180.56,
+   "prix": 265.1199951171875,
+   "prix_achat": 258.8800048828125,
+   "perf_depuis_achat": 0.0241,
+   "date_achat": "2026-10-08",
+   "poids": 0.0189
+  },
+  {
+   "ticker": "HOOD",
+   "secteur": "Finance",
+   "valeur": 178.15,
+   "prix": 77.86000061035156,
+   "prix_achat": 80.91000366210938,
+   "perf_depuis_achat": -0.0377,
+   "date_achat": "2026-11-06",
+   "poids": 0.0186
+  },
+  {
+   "ticker": "MRNA",
+   "secteur": "Santé",
+   "valeur": 162.68,
+   "prix": 223.3699951171875,
+   "prix_achat": 254.19000244140625,
+   "perf_depuis_achat": -0.1212,
+   "date_achat": "2026-11-06",
+   "poids": 0.017
+  }
+ ],
+ "repartition_secteurs": {
+  "IT": 0.3108,
+  "Santé": 0.2905,
+  "Finance": 0.1584,
+  "Énergie": 0.0636,
+  "Industrie": 0.0593,
+  "Conso. cyclique": 0.0396,
+  "Conso. de base": 0.0394,
+  "Services publics": 0.0194,
+  "Immobilier": 0.0191
+ },
+ "meilleures_lignes": [
+  {
    "ticker": "AIZ",
-   "perf": 0.1251
+   "perf": 0.1805
+  },
+  {
+   "ticker": "HUM",
+   "perf": 0.1624
+  },
+  {
+   "ticker": "CPAY",
+   "perf": 0.1496
+  },
+  {
+   "ticker": "WST",
+   "perf": 0.1463
   },
   {
    "ticker": "ADP",
-   "perf": 0.1205
+   "perf": 0.1448
   }
  ],
  "pires_lignes": [
   {
-   "ticker": "MRVL",
-   "perf": -0.4859
+   "ticker": "SNDK",
+   "perf": -0.4501
   },
   {
-   "ticker": "SNDK",
-   "perf": -0.4812
+   "ticker": "MRVL",
+   "perf": -0.4293
   },
   {
    "ticker": "DELL",
-   "perf": -0.4282
+   "perf": -0.4003
   },
   {
-   "ticker": "STX",
-   "perf": -0.405
+   "ticker": "DDOG",
+   "perf": -0.3274
   },
   {
    "ticker": "FTNT",
-   "perf": -0.3715
+   "perf": -0.3272
   }
  ],
  "signaux_du_mois": [
@@ -1581,6 +930,11 @@
    "date": "2026-11-06",
    "strategie": 9258.58,
    "spy": 9500.73
+  },
+  {
+   "date": "2026-11-13",
+   "strategie": 9566.02,
+   "spy": 9747.26
   }
  ]
 }
