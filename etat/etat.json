@@ -8,175 +8,175 @@
    "prix_achat": 270.7300109863281,
    "secteur": "Industrie",
    "date_achat": "2026-10-08",
-   "dernier_prix": 301.7099914550781
+   "dernier_prix": 319.42999267578125
   },
   "AES": {
    "actions": 12.449691499528852,
    "prix_achat": 14.930000305175781,
    "secteur": "Services publics",
    "date_achat": "2026-10-08",
-   "dernier_prix": 15.020000457763672
+   "dernier_prix": 15.029999732971191
   },
   "AIZ": {
    "actions": 0.6030192546359606,
    "prix_achat": 272.8599853515625,
    "secteur": "Finance",
    "date_achat": "2026-10-08",
-   "dernier_prix": 316.6499938964844
+   "dernier_prix": 328.17999267578125
   },
   "AMD": {
    "actions": 0.41227264308391764,
    "prix_achat": 620.6799926757812,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 424.3900146484375
+   "dernier_prix": 424.5400085449219
   },
   "BAX": {
    "actions": 7.178243683651087,
    "prix_achat": 23.899999618530273,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 25.389999389648438
+   "dernier_prix": 26.790000915527344
   },
   "CNC": {
    "actions": 2.6545299231994206,
    "prix_achat": 64.54000091552734,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 63.779998779296875
+   "dernier_prix": 65.77999877929688
   },
   "CPAY": {
    "actions": 0.406729303286213,
    "prix_achat": 402.0799865722656,
    "secteur": "Finance",
    "date_achat": "2026-10-08",
-   "dernier_prix": 429.8399963378906
+   "dernier_prix": 458.29998779296875
   },
   "CRL": {
    "actions": 0.5484916958969829,
    "prix_achat": 298.0,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 314.32000732421875
+   "dernier_prix": 337.3900146484375
   },
   "CRWD": {
    "actions": 0.8535127541847318,
    "prix_achat": 263.010009765625,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 229.44000244140625
+   "dernier_prix": 217.1999969482422
   },
   "DDOG": {
    "actions": 1.0339975319222632,
    "prix_achat": 273.79998779296875,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 157.3699951171875
+   "dernier_prix": 165.75
   },
   "DELL": {
    "actions": 0.5635007818497765,
    "prix_achat": 574.5499877929688,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 278.0199890136719
+   "dernier_prix": 316.9599914550781
   },
   "EXPD": {
    "actions": 1.0028000138734594,
    "prix_achat": 193.7100067138672,
    "secteur": "Industrie",
    "date_achat": "2026-10-08",
-   "dernier_prix": 192.55999755859375
+   "dernier_prix": 199.4600067138672
   },
   "FTNT": {
    "actions": 1.5577828751094849,
    "prix_achat": 189.10000610351562,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 124.55999755859375
+   "dernier_prix": 139.47999572753906
   },
   "HPE": {
    "actions": 4.1350660996282524,
    "prix_achat": 71.0,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 40.90999984741211
+   "dernier_prix": 42.7599983215332
   },
   "HUM": {
    "actions": 0.4268154086350328,
    "prix_achat": 387.1199951171875,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 390.0
+   "dernier_prix": 405.4599914550781
   },
   "IQV": {
    "actions": 0.6810393272194205,
    "prix_achat": 258.8800048828125,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 245.82000732421875
+   "dernier_prix": 249.38999938964844
   },
   "MET": {
    "actions": 1.8838599521444253,
    "prix_achat": 98.47000122070312,
    "secteur": "Finance",
    "date_achat": "2026-10-08",
-   "dernier_prix": 95.66999816894531
+   "dernier_prix": 101.06999969482422
   },
   "MPC": {
    "actions": 0.49666501052606143,
    "prix_achat": 463.3399963378906,
    "secteur": "Énergie",
    "date_achat": "2026-10-08",
-   "dernier_prix": 367.19000244140625
+   "dernier_prix": 359.79998779296875
   },
   "MRVL": {
    "actions": 1.3110971329631078,
    "prix_achat": 274.6600036621094,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 122.27999877929688
+   "dernier_prix": 140.5399932861328
   },
   "MU": {
    "actions": 0.2682998712655651,
    "prix_achat": 1035.8399658203125,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 594.510009765625
+   "dernier_prix": 646.9500122070312
   },
   "NTAP": {
    "actions": 1.0941953336595813,
    "prix_achat": 231.0500030517578,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 157.64999389648438
+   "dernier_prix": 172.6699981689453
   },
   "PANW": {
    "actions": 0.5898767312434139,
    "prix_achat": 398.5,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 343.32000732421875
+   "dernier_prix": 366.760009765625
   },
   "PSX": {
    "actions": 0.7534059508935166,
    "prix_achat": 281.6000061035156,
    "secteur": "Énergie",
    "date_achat": "2026-10-08",
-   "dernier_prix": 239.3300018310547
+   "dernier_prix": 242.1199951171875
   },
   "RVTY": {
    "actions": 1.1935201498599253,
    "prix_achat": 152.16000366210938,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 145.22000122070312
+   "dernier_prix": 151.27000427246094
   },
   "SJM": {
    "actions": 1.4180536717402032,
    "prix_achat": 119.41000366210938,
    "secteur": "Conso. de base",
    "date_achat": "2026-10-08",
-   "dernier_prix": 133.67999267578125
+   "dernier_prix": 126.86000061035156
   },
   "SNDK": {
    "actions": 0.2216929462727019,
@@ -190,168 +190,168 @@
    "prix_achat": 86.41000366210938,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 84.5
+   "dernier_prix": 87.30000305175781
   },
   "STT": {
    "actions": 1.118186240053073,
    "prix_achat": 175.08999633789062,
    "secteur": "Finance",
    "date_achat": "2026-10-08",
-   "dernier_prix": 155.3800048828125
+   "dernier_prix": 164.69000244140625
   },
   "STX": {
    "actions": 0.40158553351476955,
    "prix_achat": 774.8250122070312,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 457.010009765625
+   "dernier_prix": 509.6600036621094
   },
   "TGT": {
    "actions": 1.1686566939807541,
    "prix_achat": 154.75999450683594,
    "secteur": "Conso. de base",
    "date_achat": "2026-10-08",
-   "dernier_prix": 165.8300018310547
+   "dernier_prix": 171.97000122070312
   },
   "V": {
    "actions": 0.43801470210971133,
    "prix_achat": 375.1000061035156,
    "secteur": "Finance",
    "date_achat": "2026-10-08",
-   "dernier_prix": 401.8699951171875
+   "dernier_prix": 429.55999755859375
   },
   "VEEV": {
    "actions": 0.609511422898454,
    "prix_achat": 284.8399963378906,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 266.2200012207031
+   "dernier_prix": 271.6000061035156
   },
   "VLO": {
    "actions": 0.5343538884409447,
    "prix_achat": 443.79998779296875,
    "secteur": "Énergie",
    "date_achat": "2026-10-08",
-   "dernier_prix": 334.17999267578125
+   "dernier_prix": 329.3900146484375
   },
   "WST": {
    "actions": 0.4630372234403889,
    "prix_achat": 363.2699890136719,
    "secteur": "Santé",
    "date_achat": "2026-10-08",
-   "dernier_prix": 390.29998779296875
+   "dernier_prix": 366.1700134277344
   },
   "ZBRA": {
    "actions": 0.57489260756847,
    "prix_achat": 382.1400146484375,
    "secteur": "IT",
    "date_achat": "2026-10-08",
-   "dernier_prix": 301.5299987792969
+   "dernier_prix": 331.5
   },
   "A": {
    "actions": 1.0593208800198175,
    "prix_achat": 174.75999450683594,
    "secteur": "Santé",
    "date_achat": "2026-11-06",
-   "dernier_prix": 170.3800048828125
+   "dernier_prix": 180.0500030517578
   },
   "BBY": {
    "actions": 1.8581442966655188,
    "prix_achat": 99.62999725341797,
    "secteur": "Conso. cyclique",
    "date_achat": "2026-11-06",
-   "dernier_prix": 97.94999694824219
+   "dernier_prix": 104.18000030517578
   },
   "DAL": {
    "actions": 2.123015110689998,
    "prix_achat": 87.19999694824219,
    "secteur": "Industrie",
    "date_achat": "2026-11-06",
-   "dernier_prix": 80.01000213623047
+   "dernier_prix": 84.81999969482422
   },
   "DOC": {
    "actions": 9.13755721035632,
    "prix_achat": 20.260000228881836,
    "secteur": "Immobilier",
    "date_achat": "2026-11-06",
-   "dernier_prix": 19.239999771118164
+   "dernier_prix": 20.959999084472656
   },
   "DXCM": {
    "actions": 2.3312794690321055,
    "prix_achat": 79.41000366210938,
    "secteur": "Santé",
    "date_achat": "2026-11-06",
-   "dernier_prix": 79.31999969482422
+   "dernier_prix": 85.1500015258789
   },
   "HOOD": {
    "actions": 2.2880596068979777,
    "prix_achat": 80.91000366210938,
    "secteur": "Finance",
    "date_achat": "2026-11-06",
-   "dernier_prix": 62.16999816894531
+   "dernier_prix": 67.91999816894531
   },
   "HPQ": {
    "actions": 6.504810861861283,
    "prix_achat": 28.459999084472656,
    "secteur": "IT",
    "date_achat": "2026-11-06",
-   "dernier_prix": 27.959999084472656
+   "dernier_prix": 32.150001525878906
   },
   "MRK": {
    "actions": 1.2616841584116145,
    "prix_achat": 146.72999572753906,
    "secteur": "Santé",
    "date_achat": "2026-11-06",
-   "dernier_prix": 133.72000122070312
+   "dernier_prix": 141.32000732421875
   },
   "MRNA": {
    "actions": 0.7283013076641903,
    "prix_achat": 254.19000244140625,
    "secteur": "Santé",
    "date_achat": "2026-11-06",
-   "dernier_prix": 195.0
+   "dernier_prix": 228.63999938964844
   },
   "PRU": {
    "actions": 1.552557149361454,
    "prix_achat": 119.23999786376953,
    "secteur": "Finance",
    "date_achat": "2026-11-06",
-   "dernier_prix": 117.7300033569336
+   "dernier_prix": 122.06999969482422
   },
   "TMO": {
    "actions": 0.2664616681603362,
    "prix_achat": 694.760009765625,
    "secteur": "Santé",
    "date_achat": "2026-11-06",
-   "dernier_prix": 669.5399780273438
+   "dernier_prix": 683.0399780273438
   },
   "TRV": {
    "actions": 0.46843852594887697,
    "prix_achat": 395.20001220703125,
    "secteur": "Finance",
    "date_achat": "2026-11-06",
-   "dernier_prix": 393.239990234375
+   "dernier_prix": 407.2900085449219
   },
   "WAT": {
    "actions": 0.40456055223775844,
    "prix_achat": 457.6000061035156,
    "secteur": "Santé",
    "date_achat": "2026-11-06",
-   "dernier_prix": 440.45001220703125
+   "dernier_prix": 460.8800048828125
   },
   "WDAY": {
    "actions": 0.9597040799938246,
    "prix_achat": 192.89999389648438,
    "secteur": "IT",
    "date_achat": "2026-11-06",
-   "dernier_prix": 174.52000427246094
+   "dernier_prix": 181.92999267578125
   },
   "WSM": {
    "actions": 0.7286739862718615,
    "prix_achat": 254.05999755859375,
    "secteur": "Conso. cyclique",
    "date_achat": "2026-11-06",
-   "dernier_prix": 210.6999969482422
+   "dernier_prix": 212.86000061035156
   }
  },
  "dernier_reequilibrage": "2026-10",
@@ -659,5 +659,5 @@
    "secteur": "Industrie"
   }
  ],
- "derniere_execution": "2026-11-21 14:36 UTC"
+ "derniere_execution": "2026-11-28 15:27 UTC"
 }
